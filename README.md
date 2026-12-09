@@ -59,7 +59,4 @@ I'm a **Software Engineer**, building client applications on **Zoho Creator** (D
 
 > My client work is private, so these are my public builds.
 
-## GitHub stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=AditiKadam-09&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AditiKadam-09&layout=compact&hide_border=true)
+📂 More work: [all my repositories](https://github.com/AditiKadam-09?tab=repositories)
